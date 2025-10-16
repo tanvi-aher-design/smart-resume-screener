@@ -1,6 +1,9 @@
 # Smart Resume Screener
 A Streamlit-based tool to automatically screen resumes using TF-IDF and OpenAI LLM.
 
+## Video Submission
+https://www.loom.com/share/9a7f5148211b4cfab7570fdb88a12494?sid=e12f0a39-9428-4ad0-8afe-b5394fc71984
+
 ## How to Run
 1. Clone the repo:
    git clone https://github.com/<your-username>/smart-resume-screener.git
